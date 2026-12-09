@@ -60,7 +60,7 @@ export default function Home() {
             </InlineLink>
             , or take a look at my{" "}
             <InlineLink
-              href="/resume_rahul-choudhury.pdf"
+              href="/Rahul_Choudhury_Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
             >
