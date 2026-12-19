@@ -11,7 +11,7 @@ const nextConfig: NextConfig = {
       {
         source: "/setup",
         destination:
-          "https://raw.githubusercontent.com/rahul-choudhury/dotfiles/main/.config/yadm/setup-linux.sh",
+          "https://raw.githubusercontent.com/rahul-choudhury/dotfiles/main/.config/yadm/setup.sh",
         permanent: false,
       },
     ];
